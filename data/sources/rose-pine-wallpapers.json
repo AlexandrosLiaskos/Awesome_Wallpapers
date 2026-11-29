@@ -848,6 +848,19 @@
       "phash": "0008104c4c100800"
     },
     {
+      "path": "os/cachy.png",
+      "sha": "593ec4de01103f521a373c9a8e66ada4cc944f18",
+      "slug": "cachy-rose-pine",
+      "title": "Cachy",
+      "tags": ["rose-pine","minimal"],
+      "width": 6000,
+      "height": 4000,
+      "bytes": 405198,
+      "animated": false,
+      "palette": [{"hex":"#191724","share":0.977},{"hex":"#abb7da","share":0.011},{"hex":"#353546","share":0.009},{"hex":"#596978","share":0.003},{"hex":"#819aad","share":0.001}],
+      "phash": "0010284c4c281000"
+    },
+    {
       "path": "os/debian.jpg",
       "sha": "2355d15990d5eb85534047a760e4beace9379ffd",
       "slug": "debian-rose-pine",
