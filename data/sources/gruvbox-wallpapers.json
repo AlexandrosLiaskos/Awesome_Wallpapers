@@ -4539,6 +4539,19 @@
       "phash": "33330d070c2c2f2d"
     },
     {
+      "path": "wallpapers/photography/foliage_by_water.webp",
+      "sha": "d4e8838ee9b36a51d95a258c755642dcfb937b5a",
+      "slug": "foliage-by-water-gruvbox",
+      "title": "Foliage by Water",
+      "tags": ["gruvbox","photo","forest","landscape"],
+      "width": 1280,
+      "height": 863,
+      "bytes": 194052,
+      "animated": false,
+      "palette": [{"hex":"#282817","share":0.45},{"hex":"#464a47","share":0.212},{"hex":"#c8d8f5","share":0.17},{"hex":"#675928","share":0.11},{"hex":"#99baf3","share":0.058}],
+      "phash": "1f87072f0f3d2f98"
+    },
+    {
       "path": "wallpapers/photography/forest-2.jpg",
       "sha": "96fa2f4b7c0c1c8b10e66eab0f6e9c85f54503ed",
       "slug": "forest-2-gruvbox",
